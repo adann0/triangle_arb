@@ -1,0 +1,9 @@
+[tool.pytest.ini_options]
+addopts = "-n auto --cov=triangle_arb --cov-report=term-missing"
+testpaths = ["tests"]
+markers = [
+    "asyncio: mark a test as an asyncio coroutine",
+]
+filterwarnings = [
+    "ignore::ResourceWarning:matplotlib",
+]

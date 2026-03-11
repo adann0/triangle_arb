@@ -1,0 +1,7 @@
+[
+  [
+    {"symbol": "BTCUSDT", "side": "BUY"},
+    {"symbol": "ETHBTC", "side": "BUY"},
+    {"symbol": "ETHUSDT", "side": "SELL"}
+  ]
+]

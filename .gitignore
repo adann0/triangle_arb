@@ -1,0 +1,11 @@
+.DS_Store
+venv
+__pycache__
+datas/
+build/
+cov_report/
+*.egg-info/
+*.so
+.coverage
+.pytest_cache/
+*.sql
